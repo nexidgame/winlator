@@ -803,7 +803,7 @@
                         android:id="@+id/TVProcessorAffinity"
                         style="@style/FieldSetLabel"
                         android:background="@color/window_background_color"
-                        android:textColor="#ffffff"
+                        android:textColor="#cdcdcd"
                         android:text="@string/processor_affinity" />
                 </FrameLayout>
             </LinearLayout>
