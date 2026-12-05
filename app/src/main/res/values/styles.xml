@@ -23,6 +23,7 @@
         <item name="android:popupWindowStyle">@style/PopupWindow</item>
         <item name="popupWindowStyle">@style/PopupWindow</item>
         <item name="android:popupMenuStyle">@style/PopupMenu</item>
+        <item name="android:colorBackgroundFloating">#2d2d2d</item>
         <item name="popupMenuStyle">@style/PopupMenu</item>
     </style>
 
